@@ -17,10 +17,12 @@ Never send private prompts or customer traces to any remote server. Use the brow
 
 ## Tools (`https://distilldiff.danielhabibiofficial.workers.dev/mcp`)
 
-- `distilldiff_compare_deployments` — Compare prompt-cached frontier, serverless LoRA, dedicated GPU, and local Apple Silicon by modeled monthly USD and setup payback days.
-- `distilldiff_check_vram` — Check model weights + KV-cache footprint across 4B–32B, quantization (`q4_k_m`, `int8`, `fp16`), context length, and concurrency against GPU VRAM limits.
+- `distilldiff_compare_inference` — Compare five monthly deployment costs in USD for aggregate daily traffic (prompt-cached frontier, serverless LoRA, dedicated GPU, local Apple Silicon).
+- `distilldiff_payback_audit` — Check setup payback days for aggregate daily calls, average tokens, and prompt cache hit rate.
+- `distilldiff_vram_fit` — Estimate decimal GB (weights + KV cache) and first context or batch over each GPU tier across 4B–32B and `q4_k_m` / `int8` / `fp16`.
+- `distilldiff_get_benchmark` — Reproduce the synthetic payback horizon or 24.3M-combination VRAM study.
 - `distilldiff_get_wakesym_study` — Retrieve the frozen prospective WakeSym `K=3` scorecard (`Switch` / `Keep` / `Insufficient evidence` verdicts, `<= 3.9%` Clopper-Pearson upper bound, `8.79s` p95 MLX failure).
-- `distilldiff_format_decision_receipt` — Format a closed `decision.receipt.v1` preview.
+- `distilldiff_format_decision_receipt` — Format a closed `decision.receipt.v1` preview offline/statelessly.
 - `distilldiff_submit_decision_receipt` — Submit ONLY after showing the exact scrubbed JSON preview and obtaining explicit human approval (`userExplicitlyApprovedSubmission: true`).
 
 ## Decision framing (`Switch` / `Keep` / `Insufficient evidence`)
