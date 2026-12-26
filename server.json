@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WellDunDun/distilldiff",
+  "title": "DistillDiff",
+  "description": "Compare frontier LLMs vs. fine-tuned small models by cost per verified outcome, payback, and VRAM.",
+  "repository": {
+    "url": "https://github.com/WellDunDun/distilldiff",
+    "source": "github"
+  },
+  "websiteUrl": "https://distilldiff.danielhabibiofficial.workers.dev/studies/wakesym",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://distilldiff.danielhabibiofficial.workers.dev/mcp"
+    }
+  ]
+}
