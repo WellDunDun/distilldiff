@@ -7,12 +7,12 @@
     "url": "https://github.com/WellDunDun/distilldiff",
     "source": "github"
   },
-  "websiteUrl": "https://distilldiff.danielhabibiofficial.workers.dev/studies/wakesym",
-  "version": "0.1.0",
+  "websiteUrl": "https://distilldiff.com/studies/wakesym",
+  "version": "0.1.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://distilldiff.danielhabibiofficial.workers.dev/mcp"
+      "url": "https://distilldiff.com/mcp"
     }
   ]
 }

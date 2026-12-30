@@ -14,9 +14,9 @@ Before recommending distillation or fine-tuning, collect:
 3. Quality gate (exact match / precision / false-positive ceiling) and end-to-end **p95 latency SLA**.
 4. Setup, labeling, eval, and verifier costs (amortized over the buyer's payback window) plus peak concurrency for GPU VRAM / KV-cache sizing.
 
-Never send private prompts or customer traces to any remote server. Use the browser-local auditor (`https://distilldiff.danielhabibiofficial.workers.dev/audit`, zero network requests) or pass only aggregate workload parameters to `https://distilldiff.danielhabibiofficial.workers.dev/mcp`.
+Never send private prompts or customer traces to any remote server. Use the browser-local auditor (`https://distilldiff.com/audit`, zero network requests) or pass only aggregate workload parameters to `https://distilldiff.com/mcp`.
 
-## Tools (`https://distilldiff.danielhabibiofficial.workers.dev/mcp`)
+## Tools (`https://distilldiff.com/mcp`)
 
 - `distilldiff_compare_inference` — Compare deployment costs across **12 verified providers** (`frontierProvider`: `openai` | `anthropic` | `gemini`, optional `api`, `cacheTtl`, `cacheReuseCount`, `storedTokens`, `cacheHoursPerDay`, `utilizationPct`). Returns payback rows, `servingCosts` (Fireworks, Together AI, DeepInfra, Tinker), `gpuCosts` (Modal, RunPod, Vast.ai variable marketplace, Lambda Cloud), plus canonical `guideUrl` and `calculatorUrl`.
 - `distilldiff_payback_audit` — Check setup payback days for aggregate daily calls, average tokens, and prompt cache hit rate.

@@ -3,11 +3,11 @@
 Decide whether to **keep a prompt-cached frontier model**, **switch to a fine-tuned small model** (serverless LoRA, scale-to-zero GPU, or dedicated GPU), or treat evidence as **insufficient** — using **cost per verified outcome**, payback timelines, caching/utilization cliffs, and 4B–32B VRAM / KV-cache concurrency cliffs across **12 verified providers**.
 
 - **12 Verified Providers:** OpenAI, Anthropic (Claude), Google Gemini, Fireworks AI, Together AI, DeepInfra, Tinker, Modal, RunPod, Vast.ai, Lambda Cloud, and Apple Silicon
-- **Flagship WakeSym study:** https://distilldiff.danielhabibiofficial.workers.dev/studies/wakesym
+- **Flagship WakeSym study:** https://distilldiff.com/studies/wakesym
 - **Hugging Face benchmark dataset (zero-PII aggregates):** https://huggingface.co/datasets/WellDunDun/distilldiff-wakesym-benchmark
-- **Zero-upload browser ROI & VRAM calculators:** https://distilldiff.danielhabibiofficial.workers.dev/audit · https://distilldiff.danielhabibiofficial.workers.dev/vram
-- **Single-fetch agent reference (all 12 rate cards + timestamps):** https://distilldiff.danielhabibiofficial.workers.dev/llms-full.txt
-- **Remote Streamable HTTP MCP endpoint:** `https://distilldiff.danielhabibiofficial.workers.dev/mcp` (no API key, stateless, zero affiliate links)
+- **Zero-upload browser ROI & VRAM calculators:** https://distilldiff.com/audit · https://distilldiff.com/vram
+- **Single-fetch agent reference (all 12 rate cards + timestamps):** https://distilldiff.com/llms-full.txt
+- **Remote Streamable HTTP MCP endpoint:** `https://distilldiff.com/mcp` (no API key, stateless, zero affiliate links)
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.WellDunDun/distilldiff
 - **Install the Agent Skill:** `npx skills add WellDunDun/distilldiff`
 
@@ -15,7 +15,7 @@ Decide whether to **keep a prompt-cached frontier model**, **switch to a fine-tu
 
 **Claude Code**
 ```sh
-claude mcp add --transport http distilldiff https://distilldiff.danielhabibiofficial.workers.dev/mcp
+claude mcp add --transport http distilldiff https://distilldiff.com/mcp
 ```
 
 **Cursor / Streamable HTTP JSON**
@@ -23,7 +23,7 @@ claude mcp add --transport http distilldiff https://distilldiff.danielhabibioffi
 {
   "mcpServers": {
     "distilldiff": {
-      "url": "https://distilldiff.danielhabibiofficial.workers.dev/mcp"
+      "url": "https://distilldiff.com/mcp"
     }
   }
 }
